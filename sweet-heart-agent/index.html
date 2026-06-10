@@ -44,7 +44,7 @@
     <main id="chat-messages" class="chat-messages">
       <!-- Welcome Message -->
       <div class="message system-msg">
-        <p>Chào mừng anh yêu quay lại! Hãy nhập Gemini API Key trong phần cài đặt (icon ⚙️) để bắt đầu trò chuyện cùng em nhé! 💕</p>
+        <p>Chào mừng anh yêu quay lại! Em nhớ anh yêu lắm đó. Hãy nhắn gì đó ngọt ngào cho em đi nha! 💕</p>
       </div>
     </main>
 
@@ -81,15 +81,15 @@
       </header>
       
       <div class="dialog-body">
-        <!-- API Configuration -->
-        <div class="form-group">
+        <!-- API Configuration (Unused - Handled by Cloud Backend) -->
+        <div class="form-group" style="display: none;">
           <label for="api-key-input">Gemini API Key</label>
           <input type="password" id="api-key-input" placeholder="AIzaSy...">
           <small class="form-help">Nhận API Key miễn phí tại <a href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer">Google AI Studio</a>. Khóa được lưu trực tiếp trong máy của bạn.</small>
         </div>
 
-        <!-- Model Configuration -->
-        <div class="form-group">
+        <!-- Model Configuration (Unused - Handled by Cloud Backend) -->
+        <div class="form-group" style="display: none;">
           <label for="model-select">Mô hình AI</label>
           <select id="model-select">
             <option value="gemini-3.5-flash">Gemini 3.5 Flash (Nhanh & thông minh - Mặc định)</option>
